@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen_ejercicio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script type="module" src="main.js"></script>
+</head>
+
+<body>
+
+    <!-- menu nav al principio de la pagina -->
+    <header>
+        <nav>
+            <a href="#introducao">Introducción</a>
+            <a href="#modalSec">Modal</a>
+            <a href="#fotosSec">Fotos</a>
+            <a href="#lista">Lista</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+<!-- sección inicio con una foto de fondo -->
+    <section id="inicio">
+
+        <div class="hero">
+            <div class="bienvenida">
+                <h1>Bienvenido</h1>
+                <p>Ejercicios de JavaScript</p>
+            </div>
+        </div>
+    </section>
+
+<!-- introducción del proyecto     -->
+    <section id="introducao">
+
+    <div class="intro-box">
+
+        <div class="intro-img">
+            <img src="img/cubo.avif" alt="Proyecto">
+        </div>
+
+        <div class="intro-texto">
+            <h2>Introducción del proyecto</h2>
+
+            <p>
+                Este proyecto es una página web creada para practicar HTML, CSS y JavaScript.
+                Está organizada en diferentes secciones con ejercicios interactivos.
+            </p>
+
+            <p>
+                Se trata de una página <strong>responsive</strong>, adaptada para ordenadores,
+                tablets y teléfonos móviles mediante CSS y media queries.
+            </p>
+
+            <p>
+                El proyecto se ejecuta utilizando <strong>Live Server</strong>,
+                permitiendo visualizar cambios en tiempo real.
+            </p>
+
+            <h3>Secciones del proyecto</h3>
+
+            <ul class="lista-secciones">
+                <li><strong>Inicio:</strong> imagen principal.</li>
+                <li><strong>Modal:</strong> ventana emergente.</li>
+                <li><strong>Fotos:</strong> cambio de imágenes.</li>
+                <li><strong>Lista:</strong> tareas dinámicas.</li>
+                <li><strong>Contacto:</strong> redes sociales.</li>
+            </ul>
+
+            <a href="#inicio" class="topoBtn">⬆ Volver al inicio</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Aqui esta la sección del Modal -->
+   <section id="modalSec">
+    <h2>Ejercicio Modal</h2>
+
+    <p>
+        En esta sección se trabaja con una ventana modal. El código está hecho con una clase de JavaScript
+        llamada <strong>Modal</strong>, que utiliza métodos para abrir, cerrar y guardar el email escrito por el usuario.
+    </p>
+
+    <button id="openBtn">Abrir modal</button>
+
+    <!-- class hidden  importante para ocultar el modal-->
+    <div id="modal" class="hidden">
+        <p>Introduce tu email:</p>
+        <input type="email" id="email" placeholder="correo@ejemplo.com">
+
+        <button id="guardarBtn">Enviar</button>
+        <button id="closeBtn">Cerrar</button>
+    </div>
+
+    <a href="#inicio" class="topoBtn">⬆ Volver al inicio</a>
+</section>
+
+    </section>
+
+   <section id="fotosSec">
+    <h2>Ejercicio Fotos</h2>
+
+    <p>
+        Esta sección muestra un ejercicio de cambio de imágenes. El código usa JavaScript para controlar
+        qué imagen aparece en pantalla y oculta las demás usando la propiedad <strong>display</strong>.
+    </p>
+
+    <img id="img" src="img/muneco_01.png" alt="Muñeco 1">
+    <img id="img2" src="img/muneco_02.png" alt="Muñeco 2">
+    <img id="img3" src="img/muneco_03.png" alt="Muñeco 3">
+
+    <button id="b1">Cambiar foto</button>
+
+    <a href="#inicio" class="topoBtn">⬆ Volver al inicio</a>
+</section>
+
+<section id="lista">
+    <h2>Lista de tareas</h2>
+
+    <p>
+        En esta sección se trabaja con una lista de tareas. El usuario puede escribir una tarea
+        en el campo de texto y añadirla a una lista. El código usa JavaScript para leer el valor
+        del input, crear un nuevo elemento <strong>&lt;li&gt;</strong> y mostrarlo dentro del
+        <strong>&lt;ul&gt;</strong>.
+    </p>
+
+    <!-- Input para escribir tareas -->
+    <input type="text" id="taskInput" placeholder="Escribe una tarea">
+
+    <!-- Botón para añadir -->
+    <button id="addBtn">Añadir</button>
+
+    <!-- Lista donde se mostrarán las tareas -->
+    <ul id="taskList"></ul>
+
+    <a href="#inicio" class="topoBtn">⬆ Volver al inicio</a>
+</section>
+
+   <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+
+    <p>
+        En esta sección se incluyen enlaces externos a redes sociales. Se usan etiquetas
+        <strong>&lt;a&gt;</strong> para crear los enlaces y etiquetas <strong>&lt;img&gt;</strong>
+        para mostrar los iconos.
+    </p>
+
+    <a href="https://www.facebook.com/?locale=es_ES">
+        <img src="img/facebook.jpg" width="100" alt="Facebook">
+    </a>
+
+    <a href="https://www.instagram.com/">
+        <img src="img/instagran.jpg" width="100" alt="Instagram">
+    </a>
+
+    <br><br>
+
+    <a href="#inicio" class="topoBtn">⬆ Volver al inicio</a>
+</section>
+
+    <footer>
+        <p>© 2026 - Mi página</p>
+    </footer>
+
+</body>
+
+</html>
